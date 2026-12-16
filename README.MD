@@ -14,11 +14,6 @@
 * BAAS apps - Social media clone, e- commerce apps....     
 
 
-## Tech Stack
-- React
-- JavaScript
-- CSS
-
 ## What I learned
 - JSX basics
 - Component structure
